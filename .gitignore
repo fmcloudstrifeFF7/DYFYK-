@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# PyInstaller build artifacts
+build/
+dist/
+*.manifest
+
+# DYFYK output + evidence (never commit real data)
+output/
+*_decrypted.txt
+*_decrypted.csv
+*_decrypted.json
+*.plist
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+*.db
